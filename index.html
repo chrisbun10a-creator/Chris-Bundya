@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentSpot - Découvrez les talents locaux</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-star"></i>
+                <span>Talent<span class="logo-highlight">Spot</span></span>
+            </a>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="#vision" class="nav-link">Vision</a></li>
+                <li><a href="#solution" class="nav-link">Solution</a></li>
+                <li><a href="#fonctionnalites" class="nav-link">Fonctionnalités</a></li>
+                <li><a href="#economie" class="nav-link">Économie</a></li>
+                <li><a href="#" class="btn btn-outline">Pré-inscription</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Découvrez les <span class="highlight">talents</span> cachés de votre ville
+                </h1>
+                <p class="hero-subtitle">
+                    La première plateforme sociale qui transforme la découverte de talents en expérience de proximité
+                </p>
+                <div class="hero-buttons">
+                    <a href="#vision" class="btn btn-primary">
+                        <i class="fas fa-play-circle"></i> Découvrir
+                    </a>
+                    <a href="#" class="btn btn-secondary">
+                        <i class="fas fa-download"></i> Télécharger l'app
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="app-interface">
+                            <div class="app-header">
+                                <div class="app-location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Paris, 15e</span>
+                                </div>
+                                <div class="app-notification">
+                                    <i class="fas fa-bell"></i>
+                                </div>
+                            </div>
+                            <div class="app-content">
+                                <div class="video-card active">
+                                    <div class="video-info">
+                                        <h4>Sophie - Chanteuse</h4>
+                                        <p>À 500m de vous</p>
+                                    </div>
+                                    <div class="video-stats">
+                                        <span><i class="fas fa-heart"></i> 245</span>
+                                        <span><i class="fas fa-gift"></i> 42</span>
+                                    </div>
+                                </div>
+                                <div class="video-card">
+                                    <div class="video-info">
+                                        <h4>Leo - Danseur</h4>
+                                        <p>À 1.2km de vous</p>
+                                    </div>
+                                    <div class="video-stats">
+                                        <span><i class="fas fa-heart"></i> 189</span>
+                                        <span><i class="fas fa-gift"></i> 31</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section id="vision" class="section vision">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Notre Vision</h2>
+                <p class="section-subtitle">Transformer la découverte de talents en expérience de proximité</p>
+            </div>
+            
+            <div class="vision-content">
+                <div class="vision-text">
+                    <p><strong>TalentSpot</strong> est la première plateforme sociale de divertissement qui se concentre sur <strong>l'authenticité</strong> et le lien direct entre les artistes émergents et leur communauté locale.</p>
+                    
+                    <div class="problem-box">
+                        <h3><i class="fas fa-exclamation-triangle"></i> Le Problème</h3>
+                        <p>Des milliers de musiciens, danseurs et artistes talentueux restent invisibles sur les réseaux sociaux classiques à cause des algorithmes qui favorisent uniquement les stars déjà établies.</p>
+                    </div>
+                </div>
+                
+                <div class="vision-stats">
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="85">0</div>
+                        <div class="stat-label">% des artistes locaux invisibles</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="72">0</div>
+                        <div class="stat-label">% du public cherche du contenu authentique</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="93">0</div>
+                        <div class="stat-label">% des talents dans un rayon de 10km</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="solution" class="section solution">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">La Solution : L'Authenticité avant tout</h2>
+                <p class="section-subtitle">Notre application mobile hybride repose sur trois piliers fondamentaux</p>
+            </div>
+            
+            <div class="solution-cards">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3>Le Brut (Raw Content)</h3>
+                    <p>Valoriser les répétitions, les sessions en studio et les coulisses. Pas de filtres, juste du vrai talent.</p>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>La Géolocalisation</h3>
+                    <p>Découvrez qui sont les talents qui se cachent dans votre propre ville, à quelques pas de chez vous.</p>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>L'Économie du Soutien</h3>
+                    <p>Un système où le fan n'est pas qu'un spectateur, mais un mécène actif qui soutient directement les artistes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fonctionnalités Section -->
+    <section id="fonctionnalites" class="section features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Fonctionnalités Maîtresses</h2>
+                <p class="section-subtitle">Une expérience complète pour artistes et fans</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <h3>Flux Dynamique</h3>
+                    </div>
+                    <p>Un défilement vidéo vertical ultra-fluide avec une option "Audio Only" pour une écoute en mode podcast/musique.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <i class="fas fa-map"></i>
+                        </div>
+                        <h3>Talent Map</h3>
+                    </div>
+                    <p>Une carte interactive pour localiser les artistes et les événements live à proximité en temps réel.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <h3>Studio Intégré</h3>
+                    </div>
+                    <p>Des outils simples pour enregistrer, mixer et publier des performances sans matériel professionnel.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-header">
+                        <div class="feature-icon">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h3>Système de "Tips"</h3>
+                    </div>
+                    <p>Une monnaie virtuelle intégrée permettant aux fans de récompenser instantanément un talent.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modèle Économique -->
+    <section id="economie" class="section economy">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Modèle Économique</h2>
+                <p class="section-subtitle">Comment nous créons une économie réelle pour les artistes</p>
+            </div>
+            
+            <div class="economy-content">
+                <div class="economy-model">
+                    <div class="revenue-stream">
+                        <h3><i class="fas fa-money-bill-wave"></i> Micro-transactions</h3>
+                        <p>Commission sur les dons versés aux artistes. Les talents reçoivent 85% de chaque don.</p>
+                        <div class="revenue-bar">
+                            <div class="revenue-fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="revenue-stream">
+                        <h3><i class="fas fa-crown"></i> Abonnements Backstage</h3>
+                        <p>Accès premium pour les fans : contenus inédits, chat privé avec l'artiste, avant-premières.</p>
+                        <div class="revenue-bar">
+                            <div class="revenue-fill" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="revenue-stream">
+                        <h3><i class="fas fa-ad"></i> Publicité Ciblée</h3>
+                        <p>Partenariats avec magasins de musique, écoles de danse et salles de spectacles locales.</p>
+                        <div class="revenue-bar">
+                            <div class="revenue-fill" style="width: 60%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="economy-cta">
+                    <h3>Pourquoi maintenant ?</h3>
+                    <p>Le marché du divertissement mobile explose, mais la demande pour le contenu local et authentique n'a jamais été aussi forte. TalentSpot ne se contente pas de diffuser du contenu, il crée une économie réelle pour les artistes de demain.</p>
+                    <div class="quote">
+                        <p>"L'objectif de TalentSpot est de devenir le 'LinkedIn du talent' combiné à l'énergie de 'TikTok', tout en gardant la proximité d'une application de quartier."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Prêt à découvrir les talents près de chez vous ?</h2>
+                <p>Rejoignez la communauté TalentSpot dès aujourd'hui</p>
+                
+                <div class="cta-form">
+                    <input type="email" placeholder="Votre adresse email" class="form-input">
+                    <button class="btn btn-primary">S'inscrire en avant-première</button>
+                </div>
+                
+                <div class="app-stores">
+                    <a href="#" class="store-btn">
+                        <i class="fab fa-apple"></i>
+                        <div>
+                            <span>Téléchargez sur</span>
+                            <strong>App Store</strong>
+                        </div>
+                    </a>
+                    <a href="#" class="store-btn">
+                        <i class="fab fa-google-play"></i>
+                        <div>
+                            <span>Disponible sur</span>
+                            <strong>Google Play</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo">
+                        <i class="fas fa-star"></i>
+                        <span>Talent<span class="logo-highlight">Spot</span></span>
+                    </a>
+                    <p>La plateforme qui révèle les talents de demain, près de chez vous.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#vision">Vision</a></li>
+                        <li><a href="#solution">Solution</a></li>
+                        <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+                        <li><a href="#economie">Économie</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="#">Conditions d'utilisation</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p>© 2024 TalentSpot. Tous droits réservés.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
